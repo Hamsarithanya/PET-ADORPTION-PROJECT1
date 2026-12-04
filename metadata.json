@@ -1,0 +1,6 @@
+{
+  "name": "PetHouse",
+  "description": "Browse adoptable pets with photo and video profiles, filter by type or age, and submit a validated adoption application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
